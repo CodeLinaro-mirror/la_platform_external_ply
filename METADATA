@@ -7,11 +7,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/dabeaz/ply.git"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/dabeaz/ply.git"
+    version: "0f398b72618c1564d71f7dc0558e6722b241875a"
+    closest_version: "3.11"
   }
-  version: "3.11"
   last_upgrade_date { year: 2018 month: 05 day: 22 }
   license_type: NOTICE
 }
